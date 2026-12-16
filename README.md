@@ -4,6 +4,8 @@
 [![rank](https://make.fun/badge/u-kestrel-forge-free-solana-hourly-cf30086b/jokelord45/u-kestrel-forge-free-solana-hourly-cf30086b/rank.svg)](https://make.fun/bounty/u-kestrel-forge-free-solana-hourly-cf30086b/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kestrel-forge-free-solana-hourly-cf30086b)
 [![reward](https://make.fun/badge/u-kestrel-forge-free-solana-hourly-cf30086b/jokelord45/u-kestrel-forge-free-solana-hourly-cf30086b/reward.svg)](https://make.fun/bounty/u-kestrel-forge-free-solana-hourly-cf30086b?utm_source=github&utm_medium=readme&utm_campaign=u-kestrel-forge-free-solana-hourly-cf30086b)
 
+Bounty: https://make.fun/c/u-kestrel-forge-free-solana-hourly-cf30086b
+
 A long-only hourly momentum bot for Solana symbols on the bars-replay/v1
 protocol: volatility-normalised multi-horizon momentum ranks each symbol,
 market breadth scales total exposure between mostly-cash and near-fully

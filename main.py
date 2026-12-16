@@ -140,7 +140,19 @@ class Bot:
         for bar in batch["bars"]:
             sym = bar["symbol"]
             if sym in self.closes:
-                self.closes[sym].append(self.price(sym, bar["c"]))
+                close = self.price(sym, bar["c"])
+                # A zero/negative/non-finite close is a bad print, not a
+                # signal: skipping it keeps log-return math finite and
+                # stops one corrupt bar from poisoning every score.
+                if close > 0 and math.isfinite(close):
+                    history = self.closes[sym]
+                    history.append(close)
+                    # Scores look back at most 33 bars (32h horizon plus
+                    # the EMA window), so cap retained history well above
+                    # that: bounded memory and per-bar cost on long
+                    # warmups, with identical scores.
+                    if len(history) > 160:
+                        del history[:-128]
         if seq < self.warmup:
             return []
         if max(len(v) for v in self.closes.values()) < 7:
